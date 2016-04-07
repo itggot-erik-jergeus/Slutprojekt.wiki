@@ -13,4 +13,4 @@ Problem: Oroliga föräldrar
 Maria Johansson
 Ålder: 42
 Familj: Hårt arbetande man, Smart och engagerad dotter, Bråkstakig son
-Problem: 
+Problem: Orolig över sin sons studier
