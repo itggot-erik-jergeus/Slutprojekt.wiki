@@ -1,0 +1,2 @@
+5 April 2016 (Tisdag)  
+Oliver Qvist sitter på bussen på väg hem från skolan och tänker modifiera sin profil på hans studieplaneringsapplikation. Oliver Qvist startar upp sin mobil och klickar på "Logga in" på applikationen. 
