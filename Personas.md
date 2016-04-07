@@ -5,7 +5,7 @@ Ralf Johansson
 Familj: Orolig moder, Hårt arbetande fader, Smart och engagerad storasyster.
 
 Problem: Glömmer läxor
-
+-----------------------------------------------------------------------------------
 
 Olof Qvist
 
@@ -14,7 +14,7 @@ Olof Qvist
 Familj: Oerhört orolig moder, Ännu oroligare fader, Isolerad lillebror
 
 Problem: Oroliga föräldrar
-
+-----------------------------------------------------------------------------------
 
 Maria Johansson
 
