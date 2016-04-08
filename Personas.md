@@ -1,7 +1,7 @@
 Ralf Johansson  
 Ålder: 10 (Årskurs: 4)  
 Familj: Orolig moder, Hårt arbetande fader, Smart och engagerad storasyster.  
-Intresse: Gillar att spela datorspel och fotboll. Favoritspelen är minecraft och Call of Duty. Han är center mitt i sin fotbollsklubb. Ralf kan bli något aggressiv ifall folk ifrågasätter honom. Ralfs favoritämne är idrott och värsta ämne är matematik, genomsnittsbetyg = D-C.  
+Intresse: Gillar att spela datorspel och fotboll. Favoritspelen är minecraft och Call of Duty. Han är center mitt i sin fotbollsklubb. Ralf kan bli något aggressiv ifall folk ifrågasätter honom. Ralfs favoritämne är idrott och värsta ämne är matematik.  
 Problem: Glömmer läxor  
 
 Olof Qvist  
