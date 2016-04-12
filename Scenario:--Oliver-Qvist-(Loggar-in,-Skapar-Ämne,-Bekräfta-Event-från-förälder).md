@@ -1,5 +1,5 @@
 5 April 2016 (Tisdag)  
 Oliver Qvist sitter på bussen på väg hem från skolan och tänker modifiera sin profil på hans studieplaneringsapplikation. Oliver Qvist startar upp sin mobil och klickar på "Logga in" på applikationen. Då skriver han in sitt användarnamn och lösenord och klickar på "Log in"  
-Sedan klickar han på "My Profile". Där väljer han "Manage Subjects", där klickar han på "Create Subject", där skriver han in "Engleska" och klickar på "Submit". Han blir redirectad till "Manage Subjects" igen.  
-Då märker Oliver att han stavade fel då han skapade ämne, så han kollar på listan över alla ämnen. Han klickar på ett kryss bredvid "Engleska" för att ta bort den. Sedan klickar han på "Create Subject" igen och stavar korrekt denna gången.  
+Sedan klickar han på "My Profile". Under "Manage Subjects", skriver han in "Engleska" och klickar på "Create ". Han blir redirectad till "My Profile" igen.  
+Då märker Oliver att han stavade fel då han skapade ämne, så han kollar på listan över alla ämnen. Han väljer Engleska i dropdown listan och klickar på "Remove" för att ta bort den. Sedan stavar han korrekt och klickar på "Create" igen.  
 Därefter klickar han på "Upcoming Events" och ser att hans moder har lagt in ett förslag på "Event" den 10 april 2016. Oliver läser detaljerna och klickar på "Confirm".
