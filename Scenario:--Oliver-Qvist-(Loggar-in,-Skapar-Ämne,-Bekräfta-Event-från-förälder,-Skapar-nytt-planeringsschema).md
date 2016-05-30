@@ -2,5 +2,5 @@
 Oliver Qvist sitter på bussen på väg hem från skolan och tänker modifiera sin profil på hans studieplaneringsapplikation. Oliver Qvist startar upp sin mobil och klickar på "Logga in" på applikationen. Då skriver han in sitt användarnamn och lösenord och klickar på "Log in"  
 Sedan klickar han på "My Profile". Under "Manage Subjects", skriver han in "Engleska" och klickar på "Create ". Han blir redirectad till "My Profile" igen.  
 Då märker Oliver att han stavade fel då han skapade ämne, så han kollar på listan över alla ämnen. Han väljer Engleska i dropdown listan och klickar på "Remove" för att ta bort den. Sedan stavar han korrekt och klickar på "Create" igen.  
-Därefter klickar han på "Upcoming Events" och ser att hans moder har lagt in ett förslag på "Event" den 10 april 2016. Oliver läser detaljerna och klickar på "Confirm".  
+Därefter klickar han på "Upcoming Events" och ser att hans moder har lagt in ett förslag på "Event" den 10 april 2016. 
 Sedan bestämmer sig Oliver för att skapa ett nytt planerings schema, så han klickar på "My Profile" och under "Manage Planning" fyller han i titeln, intervall längderna, antal och tillåter helger. Sedan klickar han på "Create"
